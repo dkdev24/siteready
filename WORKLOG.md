@@ -2403,3 +2403,12 @@ site and GA Realtime showed the visit under `G-8EB1Z0RX3W`, so the consent-gated
   `normalize()` needs no change. After the pin change: `npm run lint` 8/8; `npm run verify-loop`
   green on all 5 fixtures (TMPDIR on home disk; wrangler pre-warmed, no cold-start flake).
 - `check-scanner-versions` now reports all pins up to date.
+
+## v1.22.3 — afdocs 0.24.0 pin
+
+**Date:** 2026-12-01
+
+- afdocs pin 0.23.0 → 0.24.0 (closes #20; verify-loop green, manual scan identical, no
+  `normalize()` change).
+- `npm run lint` passes. Version-bump commit on `main`; tag `v1.22.3`, GitHub release and npm
+  publish follow at publish time (Daniel publishes from his Mac).

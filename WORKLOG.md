@@ -2412,3 +2412,11 @@ site and GA Realtime showed the visit under `G-8EB1Z0RX3W`, so the consent-gated
   `normalize()` change).
 - `npm run lint` passes. Version-bump commit on `main`; tag `v1.22.3`, GitHub release and npm
   publish follow at publish time (Daniel publishes from his Mac).
+
+## 2026-12-06 — 1.22.3 publish bookkeeping (no version bump)
+
+- npm publish done by Daniel from his Mac on 2026-12-05 (npm `latest` = 1.22.3, verified
+  2026-12-06 via `npm view siteready version`).
+- Tag `v1.22.3` created on the version-bump commit `8885c45` and pushed; GitHub release
+  "v1.22.3 — afdocs 0.24.0 pin" created (notes from the v1.22.3 entry above).
+- HANDOFF "publish pending" notes updated to published (Current Version, Right Now).

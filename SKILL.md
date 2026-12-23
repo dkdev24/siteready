@@ -3,8 +3,8 @@ name: siteready
 description: >-
   Scan any website for "agent readiness" (can an AI agent actually read and use this site — llms.txt,
   markdown mirrors, structured data, agent-friendly errors, per afdocs and Vercel's Is Agentic
-  standards), get one unified scorecard, and — for a local Astro (with or without Starlight) +
-  Cloudflare Pages checkout — auto-fix the issues a fixer supports and prove the improvement with a
+  standards), get one unified scorecard, and — for a local checkout on a supported stack
+  (Astro, Next.js, SvelteKit or Jekyll) — auto-fix the issues a fixer supports and prove the improvement with a
   before/after diff. Use this whenever the user asks to check, audit, or improve a site's readiness for AI
   agents/crawlers/LLMs, mentions llms.txt, the AFDocs spec, is-agentic.com, "agent-friendly docs,"
   or wants a doc site scored and remediated for AI/agent consumption — even if they just paste a
@@ -174,8 +174,8 @@ local score as final. If the site is (or will be) deployed on one of those platf
 
 ## Supported fixer today
 
-**Astro + Starlight + Cloudflare Pages**, **plain Astro (no Starlight) + Cloudflare Pages**, and
-**Next.js (App Router) + Vercel or AWS (CloudFront + OpenNext)** have auto-fixers (see `README.md` "Status"). The plain-Astro
+**Astro + Starlight**, **plain Astro (no Starlight)**, **Next.js (App Router)**, **SvelteKit
+(adapter-static)** and **Jekyll** have auto-fixers; `README.md` "Status" lists the supported hosts for each. The plain-Astro
 fixer is intentionally narrower — no `docs` collection or component-override convention to build on
 means it can't safely generate a content-aware `llms.txt` or `.md` mirror routes without guessing
 the site's own routing (a wrong guess produces broken links). It covers what's safe for any Astro

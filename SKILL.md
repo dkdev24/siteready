@@ -53,10 +53,8 @@ tested, not buried inside the siteready installation.
 result back to the user before the next.** This lets them see and act on each step's own output —
 the `enhance` diff, in particular, is worth a look before re-scanning. `loop` chains all three into
 one command with no review step in between; use it only when the user asks for a single pass or a
-quick check (e.g. a POC), not as your default even for a routine request. It's no longer blocked on
-tunnel reliability — an earlier theory that two Quick Tunnels opened back-to-back were unsafe turned
-out to be wrong (see the tunnel note below) — so `loop`'s only real cost is losing the chance to
-review `enhance`'s diff before it gets re-scanned.
+quick check (e.g. a POC), not as your default even for a routine request. Its cost
+is losing the chance to review `enhance`'s diff before it gets re-scanned.
 
 **`enhance` needs a local checkout of the target site's own repo — a URL alone is not enough.**
 Its fixes are source-file edits (an `llms.txt` endpoint, a Cloudflare Pages Function, a layout

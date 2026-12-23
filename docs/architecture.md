@@ -223,9 +223,9 @@ scanner/fixer needs its own OS branching:
   `shell: true` is set — plain executables don't need this, but anything invoked through npm's
   Windows batch-file shims does. `lib/local-server.js` sets it conditionally on `win32`.
 
-**Node version note:** siteready itself only needs Node ≥18, but `fixtures/astro-starlight-cf-pages`
+**Node version note:** siteready itself only needs Node ≥22, but `fixtures/astro-starlight-cf-pages`
 pins a floating Astro range that currently requires **Node ≥22.12** to build, and `next@16` (used
-by `fixtures/nextjs-vercel`) requires **Node ≥20.9** — CI runs on Node 22 to satisfy both. If
+by `fixtures/nextjs-vercel`) requires **Node ≥20.9** — CI runs on Node 24, which satisfies both. If
 `scan-local`/`verify-loop.js` fails with "Node.js vX is not supported by Astro" (or an equivalent
 Next.js engine error), that's a fixture's own dependency, not siteready — upgrade Node, don't
 downgrade the fixture's declared range.

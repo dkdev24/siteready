@@ -2420,3 +2420,14 @@ site and GA Realtime showed the visit under `G-8EB1Z0RX3W`, so the consent-gated
 - Tag `v1.22.3` created on the version-bump commit `8885c45` and pushed; GitHub release
   "v1.22.3 — afdocs 0.24.0 pin" created (notes from the v1.22.3 entry above).
 - HANDOFF "publish pending" notes updated to published (Current Version, Right Now).
+
+## 2026-12-25 — domutils fixture override (no version bump)
+
+- Per Daniel's approval, added `domutils: ^4.1.0` overrides to the three Astro
+  fixtures (astro-cf-pages, astro-md-duplicates-cf-pages,
+  astro-starlight-cf-pages); lockfiles resolve domutils 4.1.2 (`b814efb`).
+- Verified in a throwaway clone first (root lint + astro-cf-pages fixture
+  build), then `npm run lint` 8/8 on the real tree. Fixture-only, no npm publish.
+- Dependabot alerts #93/#94/#95 all show `fixed` after push. A new alert #96
+  (postcss-selector-parser, medium, astro-starlight fixture) appeared on
+  rescan and was left for Daniel's call.

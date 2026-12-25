@@ -2430,4 +2430,6 @@ site and GA Realtime showed the visit under `G-8EB1Z0RX3W`, so the consent-gated
   build), then `npm run lint` 8/8 on the real tree. Fixture-only, no npm publish.
 - Dependabot alerts #93/#94/#95 all show `fixed` after push. A new alert #96
   (postcss-selector-parser, medium, astro-starlight fixture) appeared on
-  rescan and was left for Daniel's call.
+  rescan; patched same day per Daniel's approval (`d26397c`, lockfile-only
+  6.1.5→6.1.6, lint 8/8), alert #96 fixed, open alerts 0, Dependabot PR #23
+  closed as superseded.

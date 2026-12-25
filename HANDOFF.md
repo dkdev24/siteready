@@ -4,7 +4,6 @@ Cross-session context memory. Update at the end of every session — keep this
 file under 80 lines. Detailed history and lists live in the linked docs below.
 
 ---
-
 ## Current Version
 
 **0.8.0** (doc-tracking system version, see WORKLOG.md). Engine/CLI is at
